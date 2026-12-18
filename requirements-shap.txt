@@ -1,0 +1,2 @@
+# Optional dependency for TreeSHAP plots in explain_best_model.py.
+shap

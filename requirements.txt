@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn==1.10.0
+matplotlib
+seaborn
+jupyter
+streamlit>=1.41
+joblib
+plotly>=5.18

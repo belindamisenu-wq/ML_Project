@@ -1,0 +1,4 @@
+model,search_method,best_cv_RMSE,best_cv_train_RMSE,cv_train_validation_RMSE_gap,search_fit_seconds,best_parameters
+Decision Tree,GridSearchCV,9.970648948634262,5.0552173182962585,4.915431630338003,79.28785099997185,"{""estimator__max_depth"": 12, ""estimator__max_features"": 0.7, ""estimator__min_samples_leaf"": 4, ""estimator__min_samples_split"": 2}"
+Random Forest,RandomizedSearchCV,8.317207286543072,4.196070053992252,4.1211372325508195,55.32753989996854,"{""estimator__n_estimators"": 30, ""estimator__min_samples_split"": 5, ""estimator__min_samples_leaf"": 5, ""estimator__max_features"": 0.5, ""estimator__max_depth"": 15, ""estimator__bootstrap"": true}"
+SVR (linear kernel),RandomizedSearchCV,9.975014458122487,8.782585579520504,1.1924288786019837,7.460943799931556,"{""estimator__regressor__loss"": ""epsilon_insensitive"", ""estimator__regressor__epsilon"": 0.7, ""estimator__regressor__C"": 0.01}"

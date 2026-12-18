@@ -1,0 +1,28 @@
+Rows: 30,925
+Columns: 51
+Exact duplicate rows: 0
+Missing target rows: 0
+Target n: 30,925
+Target mean: -88.4637
+Target median: -88.0000
+Target standard deviation: 11.0621
+Target min/max: -118.5000 / -58.5000
+Target IQR: -96.0000 to -81.0000
+Target 1.5*IQR outlier count: 0 (flag only; not removed)
+
+Pearson correlation with Level (pairwise available cases):
+  LTERSSI: r=0.9280; n=9,893
+  SecondCell_RSRP: r=0.6661; n=19,717
+  NRxLev1: r=0.6427; n=24,496
+  SNR: r=0.3517; n=30,925
+  CQI: r=0.2271; n=24,623
+  SecondCell_SNR: r=0.2051; n=19,717
+  NQual1: r=0.1497; n=24,496
+  SecondCell_CELLID: r=0.1350; n=19,717
+  SecondCell_PSC: r=0.1288; n=19,717
+  Altitude: r=0.1288; n=30,925
+  ElapsedTime: r=-0.1238; n=30,925
+  NLAC1: r=-0.1085; n=24,496
+  PSC: r=0.1045; n=30,925
+  Node_Longitude: r=0.0994; n=30,925
+  Longitude: r=0.0963; n=30,925
